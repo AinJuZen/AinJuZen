@@ -16,6 +16,7 @@
 
 有时候，会把开发过程中一些小巧思做成工具开源：
 
+- **[AI 严父 DRAF](https://github.com/AinJuZen/DRAF)** —— 让一个 AI 去管其他 AI：把活拆成 md 工单交给本机的 AI，谁接了、做到哪、交了什么，一张台账看得见（Windows · 单 exe · 零依赖 · MIT）
 - **[ComfyUI-ModelMirror](https://github.com/AinJuZen/ComfyUI-ModelMirror)** —— 缺模型时从镜像补，不用等官方那个按钮转圈
 - **[ComfyUI-ModelSorter](https://github.com/AinJuZen/ComfyUI-ModelSorter)** —— 下了模型不知道放哪个目录，它读文件头判断，不猜文件名
 - **[ComfyUI-ManagerFix](https://github.com/AinJuZen/ComfyUI-ManagerFix)** —— Manager 列表拉不到，把地址改成镜像，改完真去拉一遍确认
